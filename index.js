@@ -1,7 +1,7 @@
 // Day 1: Hello World
 console.log("Hello, World!");
 
-// Day 2: Variables using LET
+// Lesson 2: Variables using LET
 let name = 'Uade';
 console.log(name);
 
@@ -14,8 +14,14 @@ console.log(name);
 let firstName = 'Uade';
 let lastName = 'Iriajen';
 
-// Day 3: Constants using CONST
+// Lesson 3: Constants using CONST
 
 const PI = 3.14;
-PI = 3.14159; // This will throw an error because PI is a constant
-conole.log(PI);
+// PI = 3.14159; // This will throw an error because PI is a constant
+console.log(PI);
+
+// Lesson 4: Mutability of Objects and Arrays
+ //N/B: Object literal - { } and Array literal - [ ] are mutable even if they are declared with const. You can change the properties of an object or the elements of an array, but you cannot reassign the variable itself to a new object or array.
+let selectedColors = ['red', 'blue'];
+selectedColors[2] = 'green';    
+console.log(selectedColors); // Output: 'red'
