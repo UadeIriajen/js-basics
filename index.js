@@ -25,3 +25,20 @@ console.log(PI);
 let selectedColors = ['red', 'blue'];
 selectedColors[2] = 'green';    
 console.log(selectedColors); // Output: 'red'
+
+// Lesson 5: Functions 
+//performing a task
+function greet(name, lastName) {
+    console.log('Hello ' + name + ' ' + lastName);
+
+}
+
+greet('Uade', 'Iriajen');
+
+//Calculating a value
+function square(number) {
+    return number * number;
+}
+
+let result = square(5);
+console.log(result); // Output: 25
