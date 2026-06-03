@@ -42,3 +42,12 @@ function square(number) {
 
 let result = square(5);
 console.log(result); // Output: 25
+  
+// Lesson 6: Dynamic Typing
+var x = 10; 
+var y = 20;
+var c = "I am a";
+
+c = c + " " + "string";
+console.log(c);
+
