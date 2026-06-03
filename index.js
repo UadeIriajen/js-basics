@@ -58,3 +58,22 @@ myVar++
 console.log(myVar); // Output: 6
 myVar--
 console.log(myVar); // Output: 5
+
+var myStr= "I'll be great\", i will keep trusting\" the process, good things take time."
+console.log(myStr); // Output: I'll be great", i will keep trusting" the process, good things take time.
+
+/******
+\'.  single quote
+\".  double quote
+\\.  backslash
+\n.  new line
+\r.  carriage return
+\t.  tab
+\b.  backspace
+\f.  form feed
+******/
+
+// concatenating strings
+var myName = "Uade";
+var myMessage = "My name is " + myName + " and I am learning JavaScript.";
+console.log(myMessage); // Output: My name is Uade and I am learning JavaScript.
