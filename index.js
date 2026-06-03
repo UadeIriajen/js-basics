@@ -51,3 +51,10 @@ var c = "I am a";
 c = c + " " + "string";
 console.log(c);
 
+// Lesson 7: Increment and Decrement Operators  
+var myVar = 5;
+
+myVar++ 
+console.log(myVar); // Output: 6
+myVar--
+console.log(myVar); // Output: 5
