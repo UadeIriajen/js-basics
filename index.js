@@ -83,3 +83,9 @@ var someAdjective = "awesome!";
 var myStr = "Learning to code is ";
 myStr += someAdjective;
 console.log(myStr); // Output: Learning to code is awesome!
+
+// Finding the length of a string
+firstName = "Uade";
+var lastLetterOfFirstName = firstName[firstName.length - 1];
+
+console.log(lastLetterOfFirstName)
