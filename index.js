@@ -89,3 +89,13 @@ firstName = "Uade";
 var lastLetterOfFirstName = firstName[firstName.length - 1];
 
 console.log(lastLetterOfFirstName)
+
+
+function wordBlanks(myNoun, myAdjective, myVerb,myAdverb) {
+    var result = "";
+    result += "The " + myAdjective + " " + myNoun + " " + myVerb + " to the store " + myAdverb
+
+    return result;
+}
+
+console.log(wordBlanks("puppy", "cute", "ran", "quickly"))
