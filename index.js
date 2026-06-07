@@ -77,3 +77,9 @@ console.log(myStr); // Output: I'll be great", i will keep trusting" the process
 var myName = "Uade";
 var myMessage = "My name is " + myName + " and I am learning JavaScript.";
 console.log(myMessage); // Output: My name is Uade and I am learning JavaScript.
+
+// Appending variables to strings
+var someAdjective = "awesome!";
+var myStr = "Learning to code is ";
+myStr += someAdjective;
+console.log(myStr); // Output: Learning to code is awesome!
