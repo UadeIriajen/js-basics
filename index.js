@@ -99,3 +99,32 @@ function wordBlanks(myNoun, myAdjective, myVerb,myAdverb) {
 }
 
 console.log(wordBlanks("puppy", "cute", "ran", "quickly"))
+
+// Global vs local variables
+var outwear = "T-Shirt";
+
+function myOutfit() {
+    var outwear = "sweater";
+    return outwear;
+}
+
+console.log(myOutfit()); // Output: sweater
+console.log(outwear); // Output: T-Shirt
+
+funtion timesFive(num) {
+    return num * 5;
+}
+
+console.log(timesFive(5)); // Output: 25
+
+// If Statements
+function trueOrFalse(wasThatTrue) {
+    if (wasThatTrue) {
+        return "Yes, that was true";
+    }
+    return "No, that was false";
+}
+
+console.log(trueOrFalse(true));
+
+
