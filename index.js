@@ -111,9 +111,9 @@ function myOutfit() {
 console.log(myOutfit()); // Output: sweater
 console.log(outwear); // Output: T-Shirt
 
-funtion timesFive(num) {
+function timesFive(num) {
     return num * 5;
-}
+}  
 
 console.log(timesFive(5)); // Output: 25
 
@@ -127,4 +127,18 @@ function trueOrFalse(wasThatTrue) {
 
 console.log(trueOrFalse(true));
 
+var myStorage = {
+    "car": {
+        "inside": {
+            "glove box": "maps",
+            "passenger seat": "crumbs"
+        },
+        "outside": {
+            "trunk": "jack"
+        }
+    }
+};
+
+var gloveBoxContents = myStorage.car.inside["glove box"];
+console.log(gloveBoxContents); // Output: maps
 
