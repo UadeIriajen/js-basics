@@ -142,3 +142,8 @@ var myStorage = {
 var gloveBoxContents = myStorage.car.inside["glove box"];
 console.log(gloveBoxContents); // Output: maps
 
+function randomNumber() {
+
+    return Math.floor(Math.random() * 10);
+}
+
