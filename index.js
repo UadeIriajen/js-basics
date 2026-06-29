@@ -147,3 +147,18 @@ function randomNumber() {
     return Math.floor(Math.random() * 10);
 }
 
+function randomRange(myMin, myMax) {
+    return Math.floor(Math.random() * (myMax - myMin + myMin))
+}
+
+var myRandom = randomRange(6, 12)
+
+console.log(myRandom)
+
+// Convert a String to an Integer with parseInt()
+function convertToInteger(str) {
+    return parseInt(str, 10);
+}
+
+convertToInteger("67");
+console.log(convertToInteger("10px")); 
