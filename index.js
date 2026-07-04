@@ -162,3 +162,30 @@ function convertToInteger(str) {
 
 convertToInteger("67");
 console.log(convertToInteger("10px")); 
+
+// Use the Conditional (Ternary) Operator
+function checkSign(num) {
+     num > 0 ? "positive" : num < 0 ? "negative" : "zero";
+     console.log(checkSign(10)); // Output: positive
+}
+
+function printManyTimes(str, num) {
+    "use strict";
+
+    const SENTENCE = str + " is cool!"
+    console.log(SENTENCE)
+
+}
+
+console.log("Coding");
+
+// Mutation of arrays
+
+const s = [5, 6, 7];
+function putInPlace() {
+    // s = [3,5,7]
+    s[0] = 3;
+    s[1] = 5;
+    s[2] = 7;
+}
+putInPlace();
